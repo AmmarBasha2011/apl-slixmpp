@@ -24,7 +24,7 @@ pip install slixmpp
 
 ## الكلمات اللي بتضيفها
 
-**2720 عنصراً عربياً** (الدوال: 2628، الثوابت: 92).
+**2716 عنصراً عربياً** (الدوال: 2625، الثوابت: 91).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -2367,9 +2367,6 @@ pip install slixmpp
 | `سليكسمب_فيتوريس_فيتور_سيسيون_سيسيون_فيتور_سيسيون` | `slixmpp.features.feature_session.session.FeatureSession` | دالة |
 | `سليكسمب_فيتوريس_فيتور_سيسيون_سيسيون_فيتور_سيسيون_بلوجين_ينيت` | `slixmpp.features.feature_session.session.FeatureSession.plugin_init` | دالة |
 | `سليكسمب_فيتوريس_فيتور_ليميتس_ستانزا_ليميتس` | `slixmpp.features.feature_limits.stanza.Limits` | دالة |
-| `سليكسمب_فيتوريس_فيتور_ليميتس_ليميتس_فيتور_ليميتس` | `slixmpp.features.feature_limits.limits.FeatureLimits` | دالة |
-| `سليكسمب_فيتوريس_فيتور_ليميتس_ليميتس_فيتور_ليميتس_بلوجين_ينيت` | `slixmpp.features.feature_limits.limits.FeatureLimits.plugin_init` | دالة |
-| `سليكسمب_فيتوريس_فيتور_ليميتس_ليميتس_ليميتس` | `slixmpp.features.feature_limits.limits.Limits` | دالة |
 | `سليكسمب_فيتوريس_فيتور_ميتشانيسمس_ستانزا_ابورت_ابورت` | `slixmpp.features.feature_mechanisms.stanza.abort.Abort` | دالة |
 | `سليكسمب_فيتوريس_فيتور_ميتشانيسمس_ستانزا_ابورت_ابورت_سيتوب` | `slixmpp.features.feature_mechanisms.stanza.abort.Abort.setup` | دالة |
 | `سليكسمب_فيتوريس_فيتور_ميتشانيسمس_ستانزا_اوث_اوث` | `slixmpp.features.feature_mechanisms.stanza.auth.Auth` | دالة |
@@ -2735,7 +2732,6 @@ pip install slixmpp
 | `سليكسمب_روستير_عنصر_TYPE_تشيكينج` | `slixmpp.roster.item.TYPE_CHECKING` | ثابت |
 | `سليكسمب_روستير_مولتي_TYPE_تشيكينج` | `slixmpp.roster.multi.TYPE_CHECKING` | ثابت |
 | `سليكسمب_سترينجبريب_يليجال_CHARS` | `slixmpp.stringprep.ILLEGAL_CHARS` | ثابت |
-| `سليكسمب_فيتوريس_فيتور_ليميتس_ليميتس_TYPE_تشيكينج` | `slixmpp.features.feature_limits.limits.TYPE_CHECKING` | ثابت |
 | `سليكسمب_كسملستريم_ريسبونس_مهلة` | `slixmpp.xmlstream.RESPONSE_TIMEOUT` | ثابت |
 | `سليكسمب_كسملستريم_ريسولفير_يودنس_افيلابل` | `slixmpp.xmlstream.resolver.AIODNS_AVAILABLE` | ثابت |
 | `سليكسمب_كسملستريم_ستانزاباس_TYPE_تشيكينج` | `slixmpp.xmlstream.stanzabase.TYPE_CHECKING` | ثابت |
