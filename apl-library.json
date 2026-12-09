@@ -1,20 +1,20 @@
 {
-  "name": "slixmpp",
-  "package": "slixmpp",
-  "version": "1.0.0",
-  "title": "مكتبة slixmpp — مكتبة slixmpp للغة APL للغة APL",
-  "description": "مكتبة slixmpp للغة APL. كلمات عربية للغة APL تلف حزمة slixmpp.",
-  "entry": "slixmpp_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "slixmpp"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "slixmpp"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-slixmpp"
+ "name": "slixmpp",
+ "package": "slixmpp",
+ "version": "1.0.0",
+ "title": "مكتبة slixmpp للغة APL",
+ "description": "مكتبة slixmpp للغة APL. كلمات عربية للغة APL تلف حزمة slixmpp.",
+ "entry": "slixmpp_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "slixmpp"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "slixmpp"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-slixmpp"
 }
