@@ -3,7 +3,7 @@
  "package": "slixmpp",
  "version": "1.0.0",
  "title": "مكتبة slixmpp للغة APL",
- "description": "مكتبة slixmpp للغة APL. كلمات عربية للغة APL تلف حزمة slixmpp.",
+ "description": "بناء عملاء وخدمات XMPP بأسماء عربية: الاتصال والحضور.",
  "entry": "slixmpp_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
